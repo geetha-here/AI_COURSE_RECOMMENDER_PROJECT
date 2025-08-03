@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS enrollments;
+DROP TABLE IF EXISTS course_skills;
+DROP TABLE IF EXISTS skills;
+DROP TABLE IF EXISTS courses;
+DROP TABLE IF EXISTS students;
+DROP TABLE IF EXISTS departments;
